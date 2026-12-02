@@ -21,12 +21,51 @@ exercises: 0 # exercise time in minutes
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
 
+# Data types
+In een spreadsheet is het type data dat de cel bevat altijd op de achtergrond gedefinieerd. Zo kan een cel tekst bevatten, maar ook bijvoorbeeld een datum of een getal. Met tekst velden kan je echter niet rekenen. Een computer kan 'goede' bijvoorbeeld niet met 'middag' bij elkaar optellen. Wanneer je een getal in een cel opslaat als tekst kan er ook niet mee worden gerekend. Je zal moeten definiëren dat het een getal is wil je ermee kunnen rekenen. In software zoals excel gebeurt het toekennen van datatype vaak op de achtergrond zonder dat de gebruiker daar erg in heeft. Wanneer data echter makkelijk leesbaar en bruikbaar moet worden gemaakt voor verschillende systemen is het echter cruciaal dat iedere kolom een consistent data type heeft. 
+
+Over het algemeen bestaan er 6 verschillende datatypen (Garcia-Molina et al., 2009): 
+
+**1. CHAR(n) / VARCHAR(n)**
+CHAR(n) = tekenreeks met een vast aantal (n) tekens.
+VARCHAR(n) = tekenreeks met een maximaal aantal (n) tekens.
+Voorbeeld: 'Amsterdam'
+
+**2. BIT(n)** (N.B. deze wordt in het erfgoed veld weinig gebruikt)
+Binaire tekenreeks bestaande uit n bits (nullen en enen).
+Voorbeeld: '0010011'
+
+**3. BOOLEAN**
+Logische waarde: waar (TRUE), onwaar (FALSE) of onbekend (UNKNOWN, weergegeven als NULL).
+
+**4. INTEGER / INT**
+Gehele getallen (zonder decimalen).
+Voorbeeld: 1232
+
+**5. FLOAT / NUMERIC**
+Getallen met decimalen, waarbij FLOAT een benaderende precisie en NUMERIC een exacte precisie biedt.
+Voorbeeld: 3.1452
+
+**6. DATE / TIME / TIMESTAMP**
+Datatypen voor het vastleggen van datums, tijdstippen of een combinatie daarvan.
+Voorbeeld: TIMESTAMP '2001-09-29 00:00:00'
+
+Daarnaast kunnen we nog een 7e onderscheiden wanneer het om geometrie gaat bij ruimtelijke data. Dit is echter iets dat in module 4 pas ter sprake zal komen en is hier enkel gegeven voor de volledigheid. 
+
+**7. GEOM**
+Vectordata weergegeven als punten, lijnen of polygonen, met coördinaten die verwijzen naar een locatie op het aardoppervlak.
+Voorbeeld: '0106000020407100000100000001030000000100000072000000E3361AC0FD2CFB4000000000CAB01F418FE4F21FC130FB4000000080F7AD1F4'
+
+
+## Dit hoofdstuk als naslagwerk
+
 Dit hoofdstuk is vooral een naslagwerk bij de bespreking van de rommelige
 dataset `historisch-glas-in-gebouwen_messy.xlsx`. Laat cursisten eerst zelf
 fouten zoeken in de dataset en gebruik daarna deze pagina om hun bevindingen
 te bespreken. Je hoeft de fouten niet één voor één te behandelen.
 
 In module 2 gaan we verder met relationele datamodellen en databases. Bepaalde *best practices* die hier aan bod komen, zoals het gebruik van unieke identificatiecodes (UIDs) worden in die module essentieel.
+
 
 In deze module gebruiken we bewust nog geen vaktermen als *normaalvorm* of *functionele afhankelijkheid*.
 
