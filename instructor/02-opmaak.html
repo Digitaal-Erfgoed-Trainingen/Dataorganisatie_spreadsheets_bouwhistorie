@@ -353,7 +353,7 @@
       </div>
     </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>Data opmaken in spreadsheets</h1>
-        <p>Last updated on 2026-11-17 |
+        <p>Last updated on 2026-12-04 |
 
         <a href="https://github.com/Digitaal-Erfgoed-Trainingen/Digitale_geletterdheid_WS1/edit/main/episodes/02-opmaak.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -393,13 +393,13 @@ spreadsheets</li>
 <p>Misschien wel de meest voorkomende fout in het gebruik van
 spreadsheetprogramma’s is dat het een soort persoonlijk notitieboek
 wordt. Dat wil zeggen dat je gebruik maakt van commentaar, ruimtelijke
-indeling, highlights etc. om informatie over te brengen. Als mensen
-kunnen we deze zaken (meestal) interpreteren, maar computers bekijken
-informatie niet op dezelfde manier.</p>
+indeling, highlights, enzovoorts om informatie over te brengen. Als
+mensen kunnen we deze zaken (meestal) interpreteren, maar computers
+bekijken informatie niet op dezelfde manier.</p>
 <p>Dankzij de kracht van computers kunnen we data veel effectiever en
 sneller beheren en analyseren. Om die mogelijkheden te benutten, moeten
-we onze data echter zo structureren dat de computer ze kan begrijpen.
-Computers interpreteren informatie namelijk heel letterlijk.</p>
+we onze data zo structureren dat de computer ze kan begrijpen. Computers
+interpreteren informatie namelijk heel letterlijk.</p>
 <p>Daarom is het belangrijk om vanaf het begin goed opgemaakte tabellen
 te maken, het liefst nog voordat je data invoert.</p>
 <p>Je kunt spreadsheets op verschillende manieren inrichten, maar
@@ -408,8 +408,8 @@ programma’s te werken. Bijvoorbeeld kleurcodes in Excel, die verdwijnen
 wanneer je de data naar een ander formaat als CSV exporteert. Ook voor
 mensen kan het lastig worden: wat nu vanzelfsprekend voelt, zoals een
 kleurcode, een afkorting of een notitie in een cel, is over zes maanden
-soms niet meer te ontcijferen, voor een collega niet en voor jezelf ook
-niet.</p>
+soms niet meer te ontcijferen - niet voor een collega en ook niet voor
+jezelf.</p>
 <div id="opmerking" class="callout">
 <div class="callout-square">
 <i class="callout-icon" data-feather="bell"></i>
@@ -421,28 +421,23 @@ niet.</p>
 <p>Voor het verzamelen van data is een bepaalde opmaak en indeling
 handig. Voor data-analyse of andere vervolgstappen kan een hele andere
 indeling of opmaak nodig zijn.</p>
-<p>Een voorbeeld: Stel dat je wilt weten of bepaalde typen glas vaker
+<p>Een voorbeeld: stel dat je wilt weten of bepaalde typen glas vaker
 voorkomen in bepaalde geografische gebieden. Dan wil je misschien
-automatisch voor elke observatie de x en y coördinaten als nieuwe
+automatisch voor elke waarneming de x en y coördinaten als nieuwe
 variabelen toevoegen. Het is dan handig om de ‘verzamel’ dataset (vaak
-‘ruwe data’ genoemd) apart te houden van de analyse datasets. Idealiter
-wil je de transformatie van ruwe data naar data die je gebruikt voor
-analyse dan automatiseren (bijvoorbeeld met een R of Python script). In
-het voorbeeld kan dit een script zijn wat automatisch de x en y
-coördinaten bepaalt op basis van het adres van een gebouw.</p>
+‘ruwe data’ genoemd) apart te houden van de analyse datasets.</p>
 </div>
 </div>
 </div>
 <div class="section level3">
 <h3 id="je-analyses-bijhouden">Je analyses bijhouden<a class="anchor" aria-label="anchor" href="#je-analyses-bijhouden"></a></h3>
-<p>Wanneer je met spreadsheets werkt, bijvoorbeeld tijdens het opschonen
-of analyseren van data, is het heel gemakkelijk om uiteindelijk een
-spreadsheet te krijgen die er heel anders uitziet dan het
-oorspronkelijke bestand.</p>
+<p>Wanneer je data opschoont of analyseert, is het heel gemakkelijk om
+uiteindelijk een spreadsheet te krijgen die er heel anders uitziet dan
+het oorspronkelijke bestand.</p>
 <p>Om je analyses te kunnen reproduceren of te kunnen achterhalen wat je
 hebt gedaan, is het verstandig om het volgende doen:</p>
-<ul><li>Wijzig nooit de oorspronkelijke (ruwe) data. Maak een nieuw bestand
-met je opgeschoonde of geanalyseerde data.</li>
+<ul><li>Wijzig nooit de oorspronkelijke (ruwe) data. Maak eerst een kopie en
+ga die opschonen en analyseren.</li>
 <li>Houd bij welke stappen je hebt uitgevoerd tijdens het opschonen of
 analyseren van de data. We raden aan dit te doen in een gewoon
 tekstbestand dat je in dezelfde map als het databestand bewaart.</li>
@@ -450,13 +445,14 @@ tekstbestand dat je in dezelfde map als het databestand bewaart.</li>
 </div>
 <div class="section level3">
 <h3 id="data-structureren-in-spreadsheets">Data structureren in spreadsheets<a class="anchor" aria-label="anchor" href="#data-structureren-in-spreadsheets"></a></h3>
-<p>De belangrijkste regel is ‘houd het netjes’, dit komt neer op:</p>
-<ol style="list-style-type: decimal"><li>Plaats alle variabelen in kolommen.</li>
+<p>De belangrijkste regel is ‘houd het netjes’. Dit komt neer op:</p>
+<ol style="list-style-type: decimal"><li>Plaats alle eigenschappen (variabelen) in kolommen.</li>
 <li>Plaats elke waarneming op een eigen rij.</li>
-<li>Combineer niet meerdere stukjes informatie in één cel. Soms lijkt
+<li>Gebruik niet meerdere stukjes informatie in één cel. Soms lijkt
 informatie één geheel te vormen, maar bedenk of je die data later ook
 afzonderlijk wilt kunnen gebruiken of sorteren.</li>
-<li>Laat de ruwe data ongewijzigd: verander ze niet!</li>
+<li>Laat de ruwe data ongewijzigd: verander ze niet! Maak een kopie en
+werk daar mee.</li>
 <li>Exporteer de opgeschoonde data naar een tekstbestand, zoals CSV
 (<em>comma-separated values</em>). Zo kan iedereen de data gebruiken.
 Bovendien is dit formaat vereist door de meeste databases.</li>
@@ -494,7 +490,7 @@ en hoe je dit zou kunnen oplossen.</p>
   Oplossing
   </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
 <div class="accordion-body">
 <ul><li>Neem ongeveer 10 minuten de tijd voor deze oefening.</li>
 <li>Alle fouten die worden beschreven in hoofdstuk <a href="03-meestvoorkomende-fouten.html">Meestvoorkomende fouten</a> komen
@@ -505,17 +501,17 @@ voor in de rommelige dataset, behalve ‘Niet invullen van nullen’.</li>
 </div>
 <p>Er zijn uitstekende bronnen beschikbaar die je helpen bij het werken
 met data in spreadsheets. Hieronder vind je enkele voorbeelden.</p>
-<p>Met betrekking tot programmeren in R:</p>
-<blockquote>
-<p>Hadley Wickham, <em>Tidy Data</em>, deel 59, nummer 10, september
-2014, <em>Journal of Statistical Software</em>. <a href="https://www.jstatsoft.org/v59/i10" class="external-link">http://www.jstatsoft.org/v59/i10</a>.</p>
-</blockquote>
 <p>Met betrekking tot het op de juiste manier organiseren van data in
 spreadsheets:</p>
 <blockquote>
 <p>Karl W. Broman &amp; Kara H. Woo (2018), <em>Data Organization in
 Spreadsheets</em>, The American Statistician, 72:1, 2-10. <a href="https://www.tandfonline.com/doi/full/10.1080/00031305.2017.1375989" class="external-link">DOI:
 10.1080/00031305.2017.1375989</a>.</p>
+</blockquote>
+<p>Met betrekking tot programmeren in R:</p>
+<blockquote>
+<p>Hadley Wickham, <em>Tidy Data</em>, deel 59, nummer 10, september
+2014, <em>Journal of Statistical Software</em>. <a href="https://www.jstatsoft.org/v59/i10" class="external-link">http://www.jstatsoft.org/v59/i10</a>.</p>
 </blockquote>
 <div id="keypoints1" class="callout keypoints">
 <div class="callout-square">
@@ -527,8 +523,8 @@ Spreadsheets</em>, The American Statistician, 72:1, 2-10. <a href="https://www.t
 <ul><li>Wijzig nooit je ruwe data. Maak altijd een kopie voordat je
 wijzigingen aanbrengt.</li>
 <li>Organiseer je data zo dat jijzelf-in-de-toekomst, anderen, en een
-computer de data kan begrijpen.</li>
-<li>Voorkom veelvoorkomende fouten in data opmaak.</li>
+computer de data kunnen begrijpen.</li>
+<li>Voorkom veelvoorkomende fouten in dataopmaak.</li>
 </ul></div>
 </div>
 </div>
@@ -600,8 +596,8 @@ any links that you are not going to use.
   "url": "https://Digitaal-Erfgoed-Trainingen.github.io/Digitale_geletterdheid_WS1/instructor/02-opmaak.html",
   "identifier": "https://Digitaal-Erfgoed-Trainingen.github.io/Digitale_geletterdheid_WS1/instructor/02-opmaak.html",
   "dateCreated": "2026-10-19",
-  "dateModified": "2026-11-17",
-  "datePublished": "2026-12-02"
+  "dateModified": "2026-12-04",
+  "datePublished": "2026-12-04"
 }
 
   </script><script>

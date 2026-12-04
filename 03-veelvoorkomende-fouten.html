@@ -362,7 +362,7 @@
       </div>
     </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>Veelvoorkomende fouten</h1>
-        <p>Last updated on 2026-12-02 |
+        <p>Last updated on 2026-12-04 |
 
         <a href="https://github.com/Digitaal-Erfgoed-Trainingen/Digitale_geletterdheid_WS1/edit/main/episodes/03-veelvoorkomende-fouten.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -381,7 +381,7 @@
 <div class="card-body">
 <div class="inner">
 <h3 class="card-title">Questions</h3>
-<ul><li>Welke fouten komen vaak voor in spreadsheet data?</li>
+<ul><li>Welke fouten komen vaak voor in spreadsheetdata?</li>
 <li>Hoe kun je deze fouten voorkomen of herstellen?</li>
 </ul></div>
 </div>
@@ -403,9 +403,9 @@ herkennen</li>
 <section><h2 class="section-heading" id="introductie">Introductie<a class="anchor" aria-label="anchor" href="#introductie"></a></h2>
 <hr class="half-width"><p>Een spreadsheet is snel gemaakt, maar dat maakt het nog geen goede
 dataset. In dit hoofdstuk bespreken we fouten die vaak voorkomen in
-spreadsheet data. De voorbeelden komen uit de dataset
+spreadsheetdata. De voorbeelden komen uit de dataset
 <code>historisch-glas-in-gebouwen_messy.xlsx</code>, met waarnemingen
-van historisch glas in monumenten. De data staat verdeeld over de
+van historisch glas in gebouwen. De data staat verdeeld over de
 tabbladen <code>voor 1900</code>, <code>Na 1900</code> en
 <code>Datum onbekend</code>.</p>
 <p>We delen de fouten in twee groepen in:</p>
@@ -417,8 +417,8 @@ uitleg?</li>
 <strong>Waardes in de cel</strong>: wat er in een cel staat. Staat
 er één waarde in, en is die overal op dezelfde manier geschreven?</li>
 </ol><p>Let op: het probleem zit soms in de cel, terwijl de oplossing in de
-opbouw ligt. Een eenheid haal je bijvoorbeeld uit de cel en zet je in de
-kolomnaam.</p>
+opbouw ligt. Een eenheid (zoals millimeter) haal je bijvoorbeeld uit de
+cel en zet je in de kolomnaam.</p>
 <div id="een-paar-begrippen" class="callout">
 <div class="callout-square">
 <i class="callout-icon" data-feather="bell"></i>
@@ -466,8 +466,9 @@ problematisch.</li>
 <li>Of het glas blank of zwart is, staat alleen in de kop boven de
 tabel. Als je de tabellen onder elkaar plakt, ben je die informatie
 kwijt.</li>
-</ul><p><strong>Wat kun je beter doen?</strong> Kijk eerst of de tabellen
-over <strong>hetzelfde soort ding</strong> gaan.</p>
+</ul><p><strong>Wat kun je beter doen?</strong></p>
+<p>Kijk eerst of de tabellen over <strong>hetzelfde soort ding</strong>
+gaan.</p>
 <ul><li>
 <em>Hetzelfde soort ding</em> (blank en zwart glas zijn allebei
 glaswaarnemingen): zet alles onder elkaar in één tabel en voeg een kolom
@@ -486,7 +487,7 @@ geknipt.</p>
 <h3 id="meerdere-tabbladen-voor-dezelfde-data">2. Meerdere tabbladen voor dezelfde data<a class="anchor" aria-label="anchor" href="#meerdere-tabbladen-voor-dezelfde-data"></a></h3>
 <p><strong>Voorbeeld.</strong> De glaswaarnemingen staan verdeeld over
 drie tabbladen: <code>voor 1900</code>, <code>Na 1900</code> en
-<code>Datum onbekend</code>. De kolommen zijn niet overal gelijk:
+<code>Datum onbekend</code>. De kolomnamen zijn niet overal gelijk:
 <code>Mon. nr.</code> heet op een ander tabblad <code>Monumentnr</code>,
 alleen tabblad <code>voor 1900</code> heeft een kolom <code>Dikte</code>
 en tabblad <code>Datum onbekend</code> heeft geen kolom
@@ -495,18 +496,18 @@ en tabblad <code>Datum onbekend</code> heeft geen kolom
 <ul><li>De naam van het tabblad bevat informatie (de periode) die niet in de
 tabel zelf staat. Bij opslaan als CSV ben je die kwijt.</li>
 <li>Wie alles samen wil bekijken, moet de tabbladen eerst samenvoegen.
-Door de verschillende kolommen gaat dat snel mis.</li>
+Door de verschillende kolommnamen gaat dat snel mis.</li>
 <li>Ook dekken de categorieën van de tabbladen niet alle mogelijke
 waarnemingen. Hoort een waarneming uit het jaar 1900 op het tabblad
 <code>voor 1900</code> of op <code>Na 1900</code>?</li>
-</ul><p><strong>Wat kun je beter doen?</strong> Zet alle waarnemingen in één
-tabel met dezelfde kolommen. De periode volgt dan vanzelf uit de
-kolommen met de datering. Gebruik tabbladen alleen voor echt
-verschillende dingen, zoals <code>waarnemingen</code> en
+</ul><p><strong>Wat kun je beter doen?</strong></p>
+<p>Zet alle waarnemingen in één tabel met dezelfde kolommen. De periode
+volgt dan vanzelf uit de kolommen met de datering. Gebruik tabbladen
+alleen voor verschillende dingen, zoals <code>waarnemingen</code> en
 <code>glassoorten</code>.</p>
-<p><strong>Wanneer is het geen probleem?</strong> Tabbladen voor
-verschillende soorten data of voor uitleg zijn prima. Het probleem is
-één dataset die over meerdere tabbladen is verdeeld.</p>
+<p><strong>Wanneer is het geen probleem?</strong></p>
+<p>Tabbladen voor verschillende soorten data of voor uitleg zijn prima.
+Het probleem is één dataset die over meerdere tabbladen is verdeeld.</p>
 </div>
 <div class="section level3">
 <h3 id="opmaak-gebruiken-om-informatie-vast-te-leggen">3. Opmaak gebruiken om informatie vast te leggen<a class="anchor" aria-label="anchor" href="#opmaak-gebruiken-om-informatie-vast-te-leggen"></a></h3>
@@ -520,10 +521,11 @@ is de kleur weg, en daarmee de informatie.</li>
 <li>Je kunt niet filteren of tellen op “alle twijfelgevallen”.</li>
 <li>Kleuren zijn niet voor iedereen goed te zien, bijvoorbeeld bij
 kleurenblindheid of een zwart-witprint.</li>
-</ul><p><strong>Wat kun je beter doen?</strong> Maak een extra kolom, zoals
-<code>zeker</code> met <code>ja</code> of <code>nee</code>. Wil je de
-twijfelgevallen toch zien? Gebruik dan voorwaardelijke opmaak die de
-kleur uit die kolom haalt.</p>
+</ul><p><strong>Wat kun je beter doen?</strong></p>
+<p>Maak een extra kolom, zoals <code>zeker</code> met <code>ja</code> of
+<code>nee</code>. Wil je de twijfelgevallen toch zien? Gebruik dan
+voorwaardelijke opmaak die bijvoorbeeld alle cellen met de waarde ‘ja’
+oranje maakt.</p>
 </div>
 <div class="section level3">
 <h3 id="opmaak-om-de-tabel-mooi-te-maken">4. Opmaak om de tabel mooi te maken<a class="anchor" aria-label="anchor" href="#opmaak-om-de-tabel-mooi-te-maken"></a></h3>
@@ -534,8 +536,8 @@ daardoor pas op rij 2.</p>
 <p><strong>Waarom is dit een probleem?</strong></p>
 <ul><li>Software verwacht de kolomnamen op de eerste rij. Een titel erboven
 verstoort het inlezen.</li>
-<li>Samengevoegde cellen maken sorteren en filteren onmogelijk of
-onbetrouwbaar. Bij opslaan als CSV staat de waarde maar in één van de
+<li>Samengevoegde cellen maken sorteren en filteren onbetrouwbaar of
+onmogelijk. Bij opslaan als CSV staat de waarde maar in één van de
 cellen.</li>
 </ul><p><strong>Wat kun je beter doen?</strong> Begin het werkblad met
 precies één rij kolomnamen. Gebruik geen samengevoegde cellen en geen
@@ -565,9 +567,9 @@ eenheid en de toegestane waarden. We gaan hiermee verder in <a href="04-kwalitei
 hoofdstuk 4</a>.</li>
 <li>Gebruik voor de betekenis van waarden een bestaande
 <strong>referentielijst</strong> of thesaurus (zie fout 12).</li>
-<li>Voeg deze informatie desnoods toe als extra sheet in de spreadsheet,
-maar zorg er voor dat deze metadata niet staat in de sheet waar de data
-zich bevindt.</li>
+<li>Voeg deze informatie desnoods toe als extra tabblad in de
+spreadsheet, maar zorg er voor dat deze metadata niet staat in de sheet
+waar de data zich bevindt.</li>
 </ul><p><strong>Wanneer is het geen probleem?</strong> Uitleg is waardevol.
 Het gaat alleen om de plek: buiten de data, op een eigen tabblad of in
 een eigen bestand.</p>
@@ -590,32 +592,40 @@ Daardoor kun je de kolom niet meer koppelen aan het
 Rijksmonumentenregister.</li>
 </ul><p><strong>Wat kun je beter doen?</strong></p>
 <ul><li>Geef elke rij een eigen code die <strong>uniek</strong> is,
-<strong>nooit leeg</strong> is en <strong>niet verandert</strong>. Dat
-kan een simpel volgnummer zijn, bijvoorbeeld <code>GLAS-0001</code>,
-<code>GLAS-0002</code>, …</li>
+<strong>nooit leeg</strong> is en <strong>niet verandert</strong>. Het
+makkelijkst is een volgnummer: <code>1</code>, <code>2</code>,
+<code>3</code>, … Je mag er een vast voorvoegsel voor zetten, zoals
+<code>GLAS-0001</code>, <code>GLAS-0002</code>. Dat voorvoegsel is voor
+elke rij hetzelfde en zegt niets over die ene rij.</li>
+<li>Geef de kolom een duidelijke naam, bijvoorbeeld
+<code>ruit_id</code>. Het hoeft niet “UID” te heten.</li>
+<li>Gebruik geen namen of omschrijvingen als UID, zoals “Grote Kerk” of
+“raam links naast de deur”. Die zijn vaak niet uniek, worden
+verschillend geschreven en kunnen veranderen.</li>
 <li>Zet het monumentnummer in een eigen kolom, altijd op dezelfde manier
 geschreven en alleen als getal. Het verwijst naar het monument.</li>
-<li>Gebruik geen namen of omschrijvingen als UID.</li>
 </ul></div>
 </section><section><h2 class="section-heading" id="waardes-in-de-cel">Waardes in de cel<a class="anchor" aria-label="anchor" href="#waardes-in-de-cel"></a></h2>
 <hr class="half-width"><div class="section level3">
 <h3 id="opmerkingen-in-een-cel">7. Opmerkingen in een cel<a class="anchor" aria-label="anchor" href="#opmerkingen-in-een-cel"></a></h3>
-<p><strong>Voorbeeld.</strong> De cel wordt gebruikt als post-it:
-twijfel of een notitie staat in de waarde zelf, zoals
-<code>cilinderglas (?)</code> en
+<p><strong>Voorbeeld.</strong></p>
+<p>De cel wordt gebruikt als post-it: twijfel of een notitie staat in de
+waarde zelf, zoals <code>cilinderglas (?)</code> en
 <code>19e eeuw (niet 100% zeker)</code>.</p>
 <p><strong>Waarom is dit een probleem?</strong></p>
 <ul><li>
 <code>cilinderglas (?)</code> wordt niet meegeteld bij
 <code>cilinderglas</code>: voor de computer is het een ander woord.</li>
 <li>Je kunt niet filteren of tellen op “alle twijfelgevallen”.</li>
-</ul><p><strong>Wat kun je beter doen?</strong> Leg twijfel vast in een eigen
-kolom, zoals <code>zeker</code> met <code>ja</code> of <code>nee</code>.
-Houd één kolom <code>opmerking</code> voor toelichting die je niet hoeft
-te tellen of te filteren.</p>
-<p><strong>Wanneer is het geen probleem?</strong> Een opmerkingenkolom
-is juist handig. Het wordt pas een probleem als belangrijke gegevens
-alleen in een opmerking staan.</p>
+</ul><p><strong>Wat kun je beter doen?</strong></p>
+<p>Leg twijfel vast in een eigen kolom, zoals <code>zeker</code> met
+<code>ja</code> of <code>nee</code>. Houd één kolom
+<code>opmerking</code> voor toelichting die je niet hoeft te tellen of
+te filteren. Wanneer je dit voor meer kolommen doet, zorg dat wel dat de
+kolomnaam duidelijk is, bijvoorbeeld <code>zeker_glas</code>.</p>
+<p><strong>Wanneer is het geen probleem?</strong></p>
+<p>Een opmerkingenkolom is juist handig. Het wordt pas een probleem als
+belangrijke gegevens alleen in een opmerking staan.</p>
 </div>
 <div class="section level3">
 <h3 id="meer-dan-één-gegeven-in-een-cel">8. Meer dan één gegeven in een cel<a class="anchor" aria-label="anchor" href="#meer-dan-%C3%A9%C3%A9n-gegeven-in-een-cel"></a></h3>
@@ -632,11 +642,12 @@ zomaar vergelijken.</li>
 <ul><li>Zet alleen het getal in de cel en de eenheid in de kolomnaam,
 bijvoorbeeld <code>dikte_mm</code>. Reken alle waarden om naar die ene
 eenheid.</li>
-<li>Verdeel een bereik over twee kolommen: <code>dikte_min_mm</code> =
-<code>6</code> en <code>dikte_max_mm</code> = <code>8</code>.</li>
+<li>Verdeel een bereik over meerdere kolommen: <code>dikte_min_mm</code>
+= <code>6</code> en <code>dikte_max_mm</code> = <code>8</code>.</li>
 <li>Komen verschillende eenheden echt voor? Gebruik dan een kolom
 <code>waarde</code> met alleen getallen en een kolom
-<code>eenheid</code> met een vaste keuzelijst.</li>
+<code>eenheid</code> met een vaste lijst waaruit gekozen kan worden. In
+hoofdstuk 4 wordt dit verder uitgelegd.</li>
 <li>Stel een controle in, zodat alleen getallen kunnen worden ingevoerd
 (zie <a href="04-kwaliteitscontrole.html">hoofdstuk 4:
 Kwaliteitscontrole, referentielijsten &amp; publieke thesauri</a>).</li>
@@ -742,7 +753,7 @@ Kwaliteitscontrole, referentielijsten &amp; publieke thesauri</a>.</p>
 <ul><li>Zet één dataset in één doorlopende tabel; gebruik aparte tabellen
 alleen voor verschillende soorten dingen.</li>
 <li>Leg informatie vast in kolommen, niet in kleur of opmaak.</li>
-<li>Zet uitleg en metadata buiten de data, in een README of data
+<li>Zet uitleg en metadata buiten de data, in een README-bestand of data
 dictionary.</li>
 <li>Geef elke rij een Unieke Identificatiecode die nooit leeg is en niet
 verandert.</li>
@@ -821,8 +832,8 @@ any links that you are not going to use.
   "url": "https://Digitaal-Erfgoed-Trainingen.github.io/Digitale_geletterdheid_WS1/03-veelvoorkomende-fouten.html",
   "identifier": "https://Digitaal-Erfgoed-Trainingen.github.io/Digitale_geletterdheid_WS1/03-veelvoorkomende-fouten.html",
   "dateCreated": "2026-10-19",
-  "dateModified": "2026-12-02",
-  "datePublished": "2026-12-02"
+  "dateModified": "2026-12-04",
+  "datePublished": "2026-12-04"
 }
 
   </script><script>

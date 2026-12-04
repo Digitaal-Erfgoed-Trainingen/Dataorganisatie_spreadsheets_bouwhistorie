@@ -248,7 +248,7 @@
         <ul><li><a href="#dataset">Dataset</a></li>
 <li><a href="#datakwaliteit-controleren">Datakwaliteit controleren</a></li>
 <li><a href="#data-dictionary">Data dictionary</a></li>
-<li><a href="#data-validatie">Data validatie</a></li>
+<li><a href="#datavalidatie">Datavalidatie</a></li>
 <li><a href="#referentielijsten-en-thesauri">Referentielijsten en thesauri</a></li>
         </ul></div><!--/div.accordion-body-->
     </div><!--/div.accordion-collapse-->
@@ -364,7 +364,7 @@
       </div>
     </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>Kwaliteitscontrole, referentielijsten &amp; publieke thesauri</h1>
-        <p>Last updated on 2026-11-17 |
+        <p>Last updated on 2026-12-04 |
 
         <a href="https://github.com/Digitaal-Erfgoed-Trainingen/Digitale_geletterdheid_WS1/edit/main/episodes/04-kwaliteitscontrole.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -401,7 +401,7 @@ waarborgen?</li>
 <ul><li>Eenvoudige kwaliteitscontroles uitvoeren</li>
 <li>Een data dictionary gebruiken om de elementen van een dataset te
 definiëren en beschrijven</li>
-<li>Data validatie gebruiken om datakwaliteit te waarborgen</li>
+<li>Datavalidatie gebruiken om datakwaliteit te waarborgen</li>
 <li>Een referentielijst of publieke thesaurus gebruiken om expliciet te
 maken wat er met een waarde wordt bedoeld</li>
 </ul></div>
@@ -439,7 +439,7 @@ groeperen?</li>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
   <h4 class="accordion-header" id="headingSolution1"> Show me the solution </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
 <div class="accordion-body">
 <p>De typefouten bij de <code>Soort glas</code> kolom zijn: -
 <code>Cilindergas</code> ipv <code>Cilinderglas</code> -
@@ -473,16 +473,19 @@ waardes tussen zitten (denk aan glas met een dikte van 1000 mm).</p>
 </div>
 </section><section><h2 class="section-heading" id="data-dictionary">Data dictionary<a class="anchor" aria-label="anchor" href="#data-dictionary"></a></h2>
 <hr class="half-width"><p>Een data dictionary (ook wel data codebook) definieert en beschrijft
-de elementen van je dataset, zodat de data door iedereen (inclusief
-jezelf over 6 maanden) juist wordt geïnterpreteerd.</p>
-<p>Een data dictionary bevat typisch de volgende onderdelen: - Naam van
-de kolom (bijv. kolomnaam zoals customer_id of leeftijd) - Gegevenstype
-(bijv. tekst/string, geheel getal/integer, datum) - Lengte en formaat
-(bijv. maximaal 50 tekens, JJJJ-MM-DD) - Definitie (wat betekent dit
-veld precies in de praktijk?) - Toegestane waardes of restricties (bijv.
-alleen ‘ja’ of ‘nee’, of een getal groter dan 0) - Relaties (hoe koppelt
-dit veld aan tabellen of andere systemen?)</p>
-<div id="data-dictionary-1" class="callout challenge">
+de elementen van je dataset. Dit zorgt dat iedereen (inclusief jezelf
+over 6 maanden) de data begrijpt.</p>
+<p>Een data dictionary bevat typisch de volgende onderdelen:</p>
+<ul><li>Naam van de kolom (bijv. kolomnaam zoals customer_id of
+leeftijd)</li>
+<li>Gegevenstype (bijv. tekst/string, geheel getal/integer, datum)</li>
+<li>Lengte en formaat (bijv. maximaal 50 tekens, JJJJ-MM-DD)</li>
+<li>Definitie (wat betekent dit veld precies in de praktijk?)</li>
+<li>Toegestane waardes of restricties (bijv. alleen ‘ja’ of ‘nee’, of
+een getal groter dan 0)</li>
+<li>Relaties (hoe koppelt dit veld aan tabellen of andere
+systemen?)</li>
+</ul><div id="data-dictionary-1" class="callout challenge">
 <div class="callout-square">
 <i class="callout-icon" data-feather="zap"></i>
 </div>
@@ -505,7 +508,7 @@ aan de data dictionary.</li>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
   <h4 class="accordion-header" id="headingSolution2"> Show me the solution </h4>
 </button>
-<div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
+<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
 <div class="accordion-body">
 <p>1: Het geeft aan over welke kolom de twijfel gaat. De twijfel zou
 anders natuurlijk op alles betrekking kunnen hebben, dus misschien had
@@ -534,7 +537,7 @@ je wel iets anders verwacht.</p>
 <td>Het geschatte jaar of periode waarin het glas is gemaakt</td>
 <td></td>
 </tr></tbody></table><p>Zoals besproken in <a href="03-veelvoorkomende-fouten.html">Hoofdstuk
-3: veelvoorkomende fouten</a> is een vrije tekst veld voor datering
+3: veelvoorkomende fouten</a> is een vrije-tekst-veld voor datering
 misschien niet de meest handige manier.</p>
 </div>
 </div>
@@ -551,20 +554,20 @@ misschien niet de meest handige manier.</p>
 <p>In een database kun je het type data, toegestane lengte, formaat,
 toegestane waardes allemaal forceren. Dit noem je een
 <code>constraint</code>. Je krijgt dan een foutmelding als je probeert
-data die niet aan de voorwaarden voldoet toe te voegen, zoals een ander
-datatype of.</p>
+data toe te voegen die niet aan de voorwaarden voldoet, zoals tekst in
+plaats van een getal.</p>
 </div>
 </div>
 </div>
-</section><section><h2 class="section-heading" id="data-validatie">Data validatie<a class="anchor" aria-label="anchor" href="#data-validatie"></a></h2>
-<hr class="half-width"><p>Een foutje is snel gemaakt. Met data-validatie kun je dat voorkomen.
+</section><section><h2 class="section-heading" id="datavalidatie">Datavalidatie<a class="anchor" aria-label="anchor" href="#datavalidatie"></a></h2>
+<hr class="half-width"><p>Een foutje is snel gemaakt. Met datavalidatie kun je dat voorkomen.
 Laten we naar een voorbeeld kijken.</p>
 <div id="accordionInstructor1" class="accordion instructor-note accordion-flush">
 <div class="accordion-item">
 <button class="accordion-button instructor-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseInstructor1" aria-expanded="false" aria-controls="collapseInstructor1">
   <h3 class="accordion-header" id="headingInstructor1">  <div class="note-square"><i aria-hidden="true" class="callout-icon" data-feather="edit-2"></i></div> Instructor Note </h3>
 </button>
-<div id="collapseInstructor1" class="accordion-collapse collapse" data-bs-parent="#accordionInstructor1" aria-labelledby="headingInstructor1">
+<div id="collapseInstructor1" class="accordion-collapse collapse" aria-labelledby="headingInstructor1" data-bs-parent="#accordionInstructor1">
 <div class="accordion-body">
 <p>Voor sommige cursisten is dit gesneden koek. Voor anderen zal het
 heel lang duren om hier doorheen te klikken. Je kunt er daarom ook voor
@@ -622,7 +625,7 @@ subcategorieën, of de zoekbalk gebruiken. Wat valt je op?</li>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution3" aria-expanded="false" aria-controls="collapseSolution3">
   <h4 class="accordion-header" id="headingSolution3"> Show me the solution </h4>
 </button>
-<div id="collapseSolution3" class="accordion-collapse collapse" data-bs-parent="#accordionSolution3" aria-labelledby="headingSolution3">
+<div id="collapseSolution3" class="accordion-collapse collapse" aria-labelledby="headingSolution3" data-bs-parent="#accordionSolution3">
 <div class="accordion-body">
 <ul><li>
 <code>Prismategel</code> valt hier onder <code>artefacten</code>
@@ -656,8 +659,8 @@ specificiteit liggen.</li>
 <p>Concluderend, referentielijsten en publieke thesauri kunnen helpen
 bij het waarborgen van de datakwaliteit. Door expliciet te zijn over wat
 we bedoelen met een bepaalde waarde, voorkomen we verwarring.</p>
-<p>Publieke Thesauri zoals de RCE erfgoed thesaurus hebben bovendien nog
-een paar voordelen:</p>
+<p>Publieke thesauri zoals de Rijksdienst voor het Cultureel Erfgoed
+(RCE) thesaurus hebben bovendien nog een paar voordelen:</p>
 <ul><li>De URL die verwijst naar een bepaalde term blijft stabiel, ook al
 verandert de naam. Voorbeeld: het gebruik van een term als
 <code>De gouden eeuw</code> is beladen en zou vervangen kunnen worden
@@ -694,10 +697,10 @@ raadzaam deze unieke URI te gebruiken en hieraan toe te voegen.</p>
 <h2 class="callout-header">Key Points</h2>
 <div class="callout-inner">
 <div class="callout-content">
-<ul><li>Gebruik data validatie om datakwaliteit te waarborgen tijdens data
-verzameling.</li>
-<li>Gebruik data filtering voor een snelle datacontrole.</li>
-<li>Maak het zo expliciet mogelijk wat er met bepaalde waardes in een
+<ul><li>Gebruik datavalidatie om datakwaliteit te waarborgen tijdens
+dataverzameling.</li>
+<li>Gebruik datafiltering voor een snelle datacontrole.</li>
+<li>Maak zo expliciet mogelijk wat er met bepaalde waardes in een
 dataset wordt bedoeld. Referentielijsten en publieke thesauri kunnen
 daarbij helpen en zorgen dat data beter doorzoekbaar worden.</li>
 </ul></div>
@@ -767,8 +770,8 @@ any links that you are not going to use.
   "url": "https://Digitaal-Erfgoed-Trainingen.github.io/Digitale_geletterdheid_WS1/instructor/04-kwaliteitscontrole.html",
   "identifier": "https://Digitaal-Erfgoed-Trainingen.github.io/Digitale_geletterdheid_WS1/instructor/04-kwaliteitscontrole.html",
   "dateCreated": "2026-10-19",
-  "dateModified": "2026-11-17",
-  "datePublished": "2026-12-02"
+  "dateModified": "2026-12-04",
+  "datePublished": "2026-12-04"
 }
 
   </script><script>
