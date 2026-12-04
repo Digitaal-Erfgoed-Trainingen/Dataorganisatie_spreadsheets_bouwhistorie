@@ -16,18 +16,18 @@ exercises: 20
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
 Misschien wel de meest voorkomende fout in het gebruik van spreadsheetprogramma's is dat het een soort persoonlijk notitieboek wordt.
-Dat wil zeggen dat je gebruik maakt van commentaar, ruimtelijke indeling, highlights etc. om informatie over te brengen.
+Dat wil zeggen dat je gebruik maakt van commentaar, ruimtelijke indeling, highlights, enzovoorts om informatie over te brengen.
 Als mensen kunnen we deze zaken (meestal) interpreteren, maar computers bekijken informatie niet op dezelfde manier.
 
 Dankzij de kracht van computers kunnen we data veel effectiever en sneller beheren en analyseren. 
-Om die mogelijkheden te benutten, moeten we onze data echter zo structureren dat de computer ze kan begrijpen. 
+Om die mogelijkheden te benutten, moeten we onze data zo structureren dat de computer ze kan begrijpen. 
 Computers interpreteren informatie namelijk heel letterlijk.
 
 
 Daarom is het belangrijk om vanaf het begin goed opgemaakte tabellen te maken, 
 het liefst nog voordat je data invoert.
 
-Je kunt spreadsheets op verschillende manieren inrichten, maar sommige keuzes kunnen je mogelijkheden beperken om met de data in andere programma's te werken. Bijvoorbeeld kleurcodes in Excel, die verdwijnen wanneer je de data naar een ander formaat als CSV exporteert. Ook voor mensen kan het lastig worden: wat nu vanzelfsprekend voelt, zoals een kleurcode, een afkorting of een notitie in een cel, is over zes maanden soms niet meer te ontcijferen, voor een collega niet en voor jezelf ook niet.
+Je kunt spreadsheets op verschillende manieren inrichten, maar sommige keuzes kunnen je mogelijkheden beperken om met de data in andere programma's te werken. Bijvoorbeeld kleurcodes in Excel, die verdwijnen wanneer je de data naar een ander formaat als CSV exporteert. Ook voor mensen kan het lastig worden: wat nu vanzelfsprekend voelt, zoals een kleurcode, een afkorting of een notitie in een cel, is over zes maanden soms niet meer te ontcijferen - niet voor een collega en ook niet voor jezelf.
 
 ::::::::::::::::::::::::::::::::::::::::: callout
 
@@ -36,33 +36,31 @@ Je kunt spreadsheets op verschillende manieren inrichten, maar sommige keuzes ku
 Voor het verzamelen van data is een bepaalde opmaak en indeling handig.
 Voor data-analyse of andere vervolgstappen kan een hele andere indeling of opmaak nodig zijn.
 
-Een voorbeeld: Stel dat je wilt weten of bepaalde typen glas vaker voorkomen in bepaalde geografische gebieden.
-Dan wil je misschien automatisch voor elke observatie de x en y coördinaten als nieuwe variabelen toevoegen.
+Een voorbeeld: stel dat je wilt weten of bepaalde typen glas vaker voorkomen in bepaalde geografische gebieden.
+Dan wil je misschien automatisch voor elke waarneming de x en y coördinaten als nieuwe variabelen toevoegen.
 Het is dan handig om de 'verzamel' dataset (vaak 'ruwe data' genoemd) apart te houden van de analyse datasets.
-Idealiter wil je de transformatie van ruwe data naar data die je gebruikt voor analyse dan automatiseren (bijvoorbeeld met een R of Python script). 
-In het voorbeeld kan dit een script zijn wat automatisch de x en y coördinaten bepaalt op basis van het adres van een gebouw.
+
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
 ### Je analyses bijhouden
 
-Wanneer je met spreadsheets werkt, bijvoorbeeld tijdens het opschonen of analyseren van data, 
-is het heel gemakkelijk om uiteindelijk een spreadsheet te krijgen die er heel anders uitziet dan het oorspronkelijke bestand.
+Wanneer je data opschoont of analyseert, is het heel gemakkelijk om uiteindelijk een spreadsheet te krijgen die er heel anders uitziet dan het oorspronkelijke bestand.
 
 Om je analyses te kunnen reproduceren of te kunnen achterhalen wat je hebt gedaan, is het verstandig om het volgende doen:
 
-* Wijzig nooit de oorspronkelijke (ruwe) data. Maak een nieuw bestand met je opgeschoonde of geanalyseerde data.
+* Wijzig nooit de oorspronkelijke (ruwe) data. Maak eerst een kopie en ga die opschonen en analyseren.
 * Houd bij welke stappen je hebt uitgevoerd tijdens het opschonen of analyseren van de data. We raden aan dit te doen in een gewoon tekstbestand dat je in dezelfde map als het databestand bewaart.
 
 Pas deze principes toe tijdens de oefeningen van deze cursus.
 
 ### Data structureren in spreadsheets
 
-De belangrijkste regel is 'houd het netjes', dit komt neer op:
+De belangrijkste regel is 'houd het netjes'. Dit komt neer op:
 
-1. Plaats alle variabelen in kolommen.
+1. Plaats alle eigenschappen (variabelen) in kolommen.
 2. Plaats elke waarneming op een eigen rij.
-3. Combineer niet meerdere stukjes informatie in één cel. Soms lijkt informatie één geheel te vormen, maar bedenk of je die data later ook afzonderlijk wilt kunnen gebruiken of sorteren.
-4. Laat de ruwe data ongewijzigd: verander ze niet!
+3. Gebruik niet meerdere stukjes informatie in één cel. Soms lijkt informatie één geheel te vormen, maar bedenk of je die data later ook afzonderlijk wilt kunnen gebruiken of sorteren.
+4. Laat de ruwe data ongewijzigd: verander ze niet! Maak een kopie en werk daar mee.
 5. Exporteer de opgeschoonde data naar een tekstbestand, zoals CSV (*comma-separated values*). Zo kan iedereen de data gebruiken. Bovendien is dit formaat vereist door de meeste databases.
 
 ::::::::::::::::::::::::::::::::::::::: challenge
@@ -94,18 +92,20 @@ Na deze oefening bespreken we gezamenlijk wat er mis was met de data en hoe je d
 
 Er zijn uitstekende bronnen beschikbaar die je helpen bij het werken met data in spreadsheets. Hieronder vind je enkele voorbeelden.
 
-Met betrekking tot programmeren in R:
-
-> Hadley Wickham, *Tidy Data*, deel 59, nummer 10, september 2014, *Journal of Statistical Software*. [http://www.jstatsoft.org/v59/i10](https://www.jstatsoft.org/v59/i10).
-
 Met betrekking tot het op de juiste manier organiseren van data in spreadsheets:
 
 > Karl W. Broman & Kara H. Woo (2018), *Data Organization in Spreadsheets*, The American Statistician, 72:1, 2-10. [DOI: 10.1080/00031305.2017.1375989](https://www.tandfonline.com/doi/full/10.1080/00031305.2017.1375989).
 
+
+Met betrekking tot programmeren in R:
+
+> Hadley Wickham, *Tidy Data*, deel 59, nummer 10, september 2014, *Journal of Statistical Software*. [http://www.jstatsoft.org/v59/i10](https://www.jstatsoft.org/v59/i10).
+
+
 :::::::::::::::::::::::::::::::::::::::: keypoints
 
 * Wijzig nooit je ruwe data. Maak altijd een kopie voordat je wijzigingen aanbrengt.
-* Organiseer je data zo dat jijzelf-in-de-toekomst, anderen, en een computer de data kan begrijpen.
-* Voorkom veelvoorkomende fouten in data opmaak.
+* Organiseer je data zo dat jijzelf-in-de-toekomst, anderen, en een computer de data kunnen begrijpen.
+* Voorkom veelvoorkomende fouten in dataopmaak.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::

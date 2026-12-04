@@ -15,29 +15,31 @@ exercises: 2 # exercise time in minutes
 
 ## Leerdoelen
 
-In deze les leer je hoe je data in spreadsheets beter kunt organiseren om er efficiënter mee te kunnen werken. Je leert hoe je bestaande data dient te structureren en nieuwe dataverzamelingen beter tot stand kunt brengen. De data wordt hierdoor bruikbaarder voor analyse en makkelijker uitwisselbaar en koppelbaar met andere datasets. N.B. In deze les leer je *niet* hoe je data analyseert met spreadsheets.
+In deze les leer je hoe je data in een spreadsheet beter ordent, bijvoorbeeld in Microsoft Excel. Je leert hoe je bestaande data netjes opbouwt. En je leert hoe je nieuwe data vanaf het begin goed verzamelt. Zo kun je je data makkelijker gebruiken voor analyse. Ook kun je de data makkelijker delen en combineren met andere data. 
 
-Na afloop van deze module kan de deelnemer:
+Let op: in deze les leer je níét hoe je data analyseert met een spreadsheet.
+
+Na afloop van deze module kan je:
 
 * Veelvoorkomende opmaakfouten herkennen en voorkomen; 
-* Eenvoudige kwaliteitscontroles uitvoeren en basisbewerkingen op tabulaire gegevens toepassen; 
+* Eenvoudige kwaliteitscontroles uitvoeren en basisbewerkingen op gegevens in een tabel toepassen; 
 * Gegevens op een correcte wijze exporteren voor gebruik in andere applicaties en analyseomgevingen.
-* Identificeren wanneer het gebruiken of opstellen van referentielijsten/thesauri van toegevoegde waarde is bij een dataset;
-* Hoe het beste omgegaan kan worden met het documenteren van afbeeldingen. 
+* Herkennen wanneer referentielijsten/thesauri gebruikt kunnen worden bij een dataset;
+* Hoe je het beste kunt omgaan met het documenteren van afbeeldingen. 
 
 ### Waarom behandelen we geen data-analyse in spreadsheets?
 
-* Data-analyse in spreadsheets vereist vaak veel handmatig uit te voeren stappen. Wanneer je iets wilt aanpassen of een analyse wilt uitvoeren met een nieuwe dataset, moet je doorgaans veel stappen handmatig opnieuw uitvoeren. 
+* Data-analyse in spreadsheets wordt vaak handmatig uitgevoerd. Wanneer je iets wilt aanpassen of een analyse wilt uitvoeren met een nieuwe dataset, moet je meestal veel stappen handmatig opnieuw uitvoeren. 
 
-* Het is lastig om analyses in spreadsheets te controleren en te reproduceren. Wanneer je later je werk opnieuw wilt bekijken of iemand om een toelichting op je analyse vraagt, is het vaak moeilijk om precies te achterhalen welke stappen zijn uitgevoerd. Dit geldt zowel voor statistische analyses als voor het maken van grafieken en visualisaties.
+* Het is lastig om analyses in spreadsheets te controleren en te reproduceren. Wanneer je later je werk opnieuw wilt bekijken of als iemand om een toelichting op je analyse vraagt, is het vaak moeilijk om precies te achterhalen welke stappen zijn uitgevoerd. Dit geldt zowel voor statistische analyses als voor het maken van grafieken en visualisaties.
 
-Natuurlijk kunnen hier ook scripts voor worden gemaakt, maar dat vergt een aanzienlijke basis programmeren, hetgeen voor de beoogde doelgroep van deze cursus te ver gaat.
+Natuurlijk kunnen hier ook scripts voor worden gemaakt, maar daarvoor moet je al een basis van programmeren beheersen. Dat is niet het doel van deze module.
 
 ## Spreadsheet software
 
-Om met tabulaire data te werken zijn er verschillende spreadsheet software beschikbaar. Omdat de meeste deelnemers waarschijnlijk Excel gebruiken, wordt deze software gebruikt bij de voorbeelden in deze cursus. Hoewel de exacte functies en opdrachten per programma kunnen verschillen kan toch ook met andere software worden gewerkt aangezien de onderliggende principes hetzelfde blijven.
+Om met data in tabellen te werken zijn er verschillende softwareprogramma's beschikbaar. Omdat de meeste deelnemers waarschijnlijk Excel gebruiken, wordt deze software gebruikt bij de voorbeelden in deze cursus. Hoewel de functies en opdrachten per programma kunnen verschillen, kan ook met andere software worden gewerkt aangezien de onderliggende principes hetzelfde blijven.
 
-Alternatieven voor Excel zijn gegeven op op de [setup pagina](index.html#software)
+Alternatieven voor Excel zijn gegeven op de [setup pagina](index.html#software)
 
 :::::::::::::::::::::::::::::::::::::::::  callout
 
@@ -53,13 +55,13 @@ Alternatieven voor Excel zijn gegeven op op de [setup pagina](index.html#softwar
  
 ## Spreadsheets voor erfgoeddata
 
-Binnen het erfgoedveld worden spreadsheets veelvuldig gebruikt om data over erfgoed objecten te verzamelen en te beheren, zoals archeologische vondsten, of bouwhistorische kenmerken van gebouwen. Spreadsheets bieden de mogelijkheid om deze data te ordenen, te selecteren en te sorteren. Daarnaast kunnen ze worden gebruikt om statistische analyses mee uit te voeren en patronen inzichtelijk te maken door bijvoorbeeld het maken van diagrammen of grafieken.
+Binnen het erfgoedveld worden spreadsheets veelvuldig gebruikt om data over erfgoedobjecten te verzamelen en te beheren, zoals archeologische vondsten of bouwhistorische kenmerken van gebouwen. Spreadsheets bieden de mogelijkheid om deze data te ordenen, te selecteren en te sorteren. Daarnaast kunnen ze worden gebruikt om statistische analyses mee uit te voeren en patronen inzichtelijk te maken doordat je er bijvoorbeeld diagrammen of grafieken van kunt maken.
 
-Erfgoedonderzoek vraagt echter steeds vaker om het combineren van gegevens uit verschillende bronnen. Denk bijvoorbeeld aan het koppelen van bouwhistorische eigenschappen aan gebouwde rijksmonumenten of losse archeologische vondsten aan archeologische opgravingen. Om dergelijke koppelingen mogelijk te maken, is het belangrijk dat gegevens systematisch worden verzameld en gestructureerd, zodat computers deze eenvoudig kunnen lezen en verwerken.
+Erfgoedonderzoek vraagt steeds vaker om het combineren van gegevens uit verschillende bronnen. Denk bijvoorbeeld aan het koppelen van bouwhistorische eigenschappen aan gebouwde rijksmonumenten of losse archeologische vondsten aan archeologische opgravingen. Om zulke koppelingen mogelijk te maken, is het belangrijk dat gegevens systematisch worden verzameld en gestructureerd, zodat computers deze eenvoudig kunnen lezen en verwerken.
 
-Doordat spreadsheetsoftware uitgebreide mogelijkheden biedt voor opmaak en presentatie, worden gegevens vaak ingericht op een manier die voor mensen goed leesbaar is, maar minder geschikt is voor geautomatiseerde analyses, verwerking in databases en uitwisseling met andere datasets. Een voorbeeld van een veelvoorkomend probleem is dat bij het opmaken van een tabel cellen worden samengevoegd waardoor het voor de computer niet meer duidelijk is bij welke kolom een datapunt hoort. Een andere veelvoorkomend probleem is dat op 1 tabblad meerdere tabellen weergegeven zijn wat het voor de computer moeilijk maakt om deze als afzonderlijke datasets te zien. 
+Doordat spreadsheetsoftware uitgebreide mogelijkheden biedt voor opmaak en presentatie, worden gegevens vaak ingericht op een manier die voor mensen goed leesbaar is, maar minder geschikt is voor geautomatiseerde analyses, verwerking in databases en uitwisseling met andere datasets. Een voorbeeld van een veelvoorkomend probleem is dat bij het opmaken van een tabel cellen worden samengevoegd waardoor het voor de computer niet meer duidelijk is bij welke kolom een datapunt hoort. Een ander veelvoorkomend probleem is dat op 1 tabblad meerdere tabellen weergegeven zijn, waardoor het voor een computer moeilijk is om deze als afzonderlijke datasets te zien. 
 
-Het opschonen van gegevens (data cleaning) helpt om de verzamelde erfgoed data koppelbaar te maken met andere bronnen. Daarnaast zorgt het opschonen van gegevens ervoor dat je dataset beter geschikt is om te importeren in software voor statistische analyses. In deze module laten we aan de hand van een paar concrete voorbeelden zien hoe je data kan opschonen. Daarnaast tonen we verschillende functies van spreadsheetprogramma’s om de kwaliteit van je gegevens te controleren en verkennende statistische analyses uit te voeren.
+Het opschonen van gegevens (data cleaning) helpt om de verzamelde erfgoeddata koppelbaar te maken met andere bronnen. Daarnaast zorgt het opschonen van gegevens ervoor dat je dataset beter geschikt is om te importeren in software voor statistische analyses. In deze module laten we aan de hand van een paar concrete voorbeelden zien hoe je data kan opschonen. Daarnaast tonen we verschillende functies van spreadsheetprogramma’s om de kwaliteit van je gegevens te controleren en verkennende statistische analyses uit te voeren.
 
 :::::::::::::::::::::::::::::::::::::::: keypoints
 
