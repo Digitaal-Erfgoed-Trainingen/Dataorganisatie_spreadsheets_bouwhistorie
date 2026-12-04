@@ -17,31 +17,31 @@ exercises: 0
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
-Veel erfgoed vrijwilligers en professionals maken foto's van erfgoed objecten. Een recente digitale foto van een erfgoedobject vormt een rijke bron van informatie om het object in zijn context te begrijpen, maar is uiteraard ook van belang bij de interpretatie. Wanneer oudere digitale foto's of inscande analoge foto's beschikbaar zijn, kunnen ook veranderingen door de tijd heen worden geanalyseerd.
+Veel erfgoedvrijwilligers en -professionals maken foto's van erfgoedobjecten. Een recente digitale foto van een erfgoedobject vormt een rijke bron van informatie om het object in zijn context te begrijpen, maar is uiteraard ook van belang bij de interpretatie. Wanneer oudere digitale foto's of inscande analoge foto's beschikbaar zijn, kunnen ook veranderingen door de tijd heen worden geanalyseerd.
 
 ::: discussion
 ## Afbeeldingen van erfgoedobjecten
-Wie verzameld of maakt wel eens foto's of tekeningen van erfgoed objecten?  
-Waar staan deze afbeeldingen en zijn deze ook gekoppeld aan een erfgoed object in een spreadsheet of database?
+Wie verzamelt of maakt wel eens foto's of tekeningen van erfgoedobjecten?  
+Waar staan deze afbeeldingen en zijn deze ook gekoppeld aan een erfgoedobject in een spreadsheet of database?
 :::
 
-Verschillende erfgoedinstellingen hebben een beeldbank waarin afbeeldingen van hun collecties in staan gepubliceerd. 
+Verschillende erfgoedinstellingen hebben een beeldbank waarin afbeeldingen van hun collecties zijn gepubliceerd. 
 
 Voorbeelden van beeldbanken:
 
-1. De Rijksdient voor het Cultureel Erfgoed heeft een beeldbank met bijna 1 miljoen foto's en tekeningen van erfgoed. Dit loopt uiteen van historische tekeningen
+1. De Rijksdienst voor het Cultureel Erfgoed heeft een beeldbank met bijna 1 miljoen foto's en tekeningen van erfgoed. Dit loopt uiteen van historische tekeningen
 zie: <https://beeldbank.cultureelerfgoed.nl> 
 
 2. Het Stadsarchief van de gemeente Amsterdam heeft een beeldbank met foto's en tekeningen van onder andere bewoners, kaarten, gebeurtenissen, documenten en gebouwen van, over en in Amsterdam.
 <https://beeldbank.cultureelerfgoed.nl/over-de-beeldbank>
 
-3. Het Van Gogh museum heeft een beeldbank met alle werken van Van Gogh:
+3. Het Van Gogh Museum heeft een beeldbank met alle werken van Van Gogh:
 <https://www.vangoghmuseum.nl/nl/collectie>
 
-4. Op wikipedia zijn veel gebouwen van een foto voorzien. Hieronder een voorbeeld van de Sint-Janskerk in Maastricht.  
+4. Op Wikipedia zijn veel gebouwen van een foto voorzien. Hieronder een voorbeeld van de Sint-Janskerk in Maastricht.  
 <https://nl.wikipedia.org/wiki/Sint-Janskerk_(Maastricht)>
 
-5. Het platform Portable Antiquities of the Netherlands (PAN) is een platform om oudheidkundige vondsten in privé-bezit te documenteren en online te publiceren om deze beschikbaar te maken voor onderzoek, musea en andere geïnteresseerden. Onderdeel vab PAN is ook dat afbeeldingen van archeologische vondsten kunnen worden gepubliceerd. <https://portable-antiquities.nl/pan/#/public>
+5. Op het platform Portable Antiquities of the Netherlands (PAN) worden oudheidkundige vondsten in privé-bezit gedocumenteerd en online te gepubliceerd om deze beschikbaar te maken voor onderzoek, musea en andere geïnteresseerden. Onderdeel van PAN is ook dat afbeeldingen van archeologische vondsten kunnen worden gepubliceerd. <https://portable-antiquities.nl/pan/#/public>
 
 ::: challenge
 ## Metadata van afbeeldingen
@@ -49,7 +49,7 @@ Bekijk de bovenstaande beeldbanken of zoek een beeldbank die je zelf interessant
 
 1. Welke eigenschappen van afbeeldingen worden er in de verschillende beeldbanken gedocumenteerd?
 2. Welk van deze eigenschappen zijn generiek en welke zijn specifiek voor het erfgoedobject?
-3. Wat zou iedere afbeelding minimaal geregistreerd moeten hebben?
+3. Wat zou er voor iedere afbeelding minimaal geregistreerd moeten worden?
 
 :::: solution
 
@@ -91,11 +91,11 @@ De verschillende portalen zeggen hier het volgende over:
 ::::
 :::
 
-Wanneer we kijken naar glas in monumenten, zien we dat sommige eigenschappen direct betrekking hebben op het erfgoedobject zelf, zoals de afmetingen en het materiaal. Andere eigenschappen, zoals de licentie en de naam van de fotograaf, hebben juist betrekking op de afbeelding van het erfgoedobject.
+Wanneer we kijken naar glas in monumenten, zien we dat sommige eigenschappen direct gaan over het erfgoedobject zelf, zoals de afmetingen en het materiaal. Andere eigenschappen, zoals de licentie en de naam van de fotograaf, hebben juist betrekking op de afbeelding van het erfgoedobject.
 
-Dit maakt het conceptueel uitdagend, omdat eigenschappen van het erfgoedobject en eigenschappen van de afbeelding gemakkelijk door elkaar kunnen lopen. Het is daarom belangrijk om een duidelijk onderscheid te maken tussen beide soorten eigenschappen.
+Dit maakt het moeilijk, omdat eigenschappen van het erfgoedobject en eigenschappen van de afbeelding gemakkelijk door elkaar kunnen lopen. Het is daarom belangrijk om een duidelijk onderscheid te maken tussen beide soorten eigenschappen.
 
-Daarbij moet worden opgemerkt dat de minimale set eigenschappen die bij een afbeelding moet worden vastgelegd sterk afhankelijk is van het platform waarop de afbeelding wordt gepubliceerd.
+De minimale set eigenschappen die bij een afbeelding moet worden vastgelegd is sterk afhankelijk van het platform waarop de afbeelding wordt gepubliceerd.
 
 
 ::: challenge
@@ -104,14 +104,20 @@ Daarbij moet worden opgemerkt dat de minimale set eigenschappen die bij een afbe
 Erfgoedvrijwilligers/glasexperts Van der Tak en Van Rest hebben een *proof of concept* opgezet voor het documenteren van glas in gebouwen en maken hierbij ook foto's, een zeer welkome collectie voor zowel vrijwilligers als professionals. Ze hebben hiervoor het volgende bestand opgezet.
 [historisch-glas-in-gebouwen_real-life_glasobject.xlsx](https://github.com/Digitaal-Erfgoed-Trainingen/Dataorganisatie_spreadsheets_bouwhistorie/raw/refs/heads/main/data/historisch-glas-in-gebouwen_real-life_glasobject.xlsx)
 
-1. Welke eigenschappen in hun spreadsheet gaat specifiek over de afbeelding?
+1. Welke eigenschappen in hun spreadsheet gaan specifiek over de afbeelding?
 2. Welke eigenschappen over de gemaakte foto's zouden ze nog toe kunnen voegen?
 
 :::: solution
 
 Eigenlijk gaat alleen kolom *fotograaf* over de genomen foto en dus over het digitale foto object. Daarnaast is een uniek koppelveld van belang. In dit geval gaat dat om de kolommen *objectid* en *globalid* (de UID). N.B. dit zijn id-s/ koppelvelden waarmee de foto aan het erfgoedobject gekoppeld is. Het is niet de unieke id van de afbeeldingen zelf. Er kunnen immers meerdere afbeeldingen van eenzelfde object worden gemaakt. Alle andere eigenschappen gaan over het erfgoedobject, in dit geval een specifiek raam. 
 
-Afhankelijk van het platform waar de foto's uiteindelijk gepubliceerd zouden gaan worden zullen meerdere eigenschappen gedocumenteerd gaan worden, maar op basis van de eerdere oefening is het aan te raden de eigenschappen  **Datering afbeelding**, **Gebruiksrechten afbeelding**, **Maker afbeelding**, **Bron / aanbieder** en **Identificatie afbeelding** ook te documenteren.
+Afhankelijk van het platform waar de foto's uiteindelijk gepubliceerd worden zullen meerdere eigenschappen gedocumenteerd gaan worden, maar op basis van de eerdere oefening is het aan te raden de volgende eigenschappen ook te documenteren:  
+
+- **Datering afbeelding**
+- **Gebruiksrechten afbeelding**
+- **Maker afbeelding**
+- **Bron / aanbieder**
+- **Identificatie afbeelding** 
 
 ::::
 :::
@@ -121,7 +127,7 @@ Afhankelijk van het platform waar de foto's uiteindelijk gepubliceerd zouden gaa
 :::::::::::::::::::::::::::::::::::::::::  callout
 **International Image Interoperability Framework**
 
-Vanuit het Netwerk Digitaal Erfgoed wordt gestimuleerd om te werken met het **International Image Interoperability Framework** (IIIF). Dit is een open standaard waarmee de online toegankelijkheid van gedigitaliseerde erfgoed objecten makkelijker wordt. IIIF wordt gebruikt door een brede groep erfgoed instituten zoals bibliotheken, archieven, musea, universiteiten, softwarebedrijven en ontwikkelaars. Meer informatie over IIIF is te vinden via de website van het [NDE](https://netwerkdigitaalerfgoed.nl/iiif/).
+Vanuit het Netwerk Digitaal Erfgoed (NDE) wordt gestimuleerd om te werken met het **International Image Interoperability Framework** (IIIF). Dit is een open standaard waarmee de online toegankelijkheid van gedigitaliseerde erfgoedobjecten makkelijker wordt. IIIF wordt gebruikt door een brede groep erfgoedinstituten zoals bibliotheken, archieven, musea, universiteiten, softwarebedrijven en ontwikkelaars. Meer informatie over IIIF is te vinden via de website van het [NDE](https://netwerkdigitaalerfgoed.nl/iiif/).
 
 :::::::::::::::::::::::::::::::::::::::::
 
@@ -131,8 +137,8 @@ Vanuit het Netwerk Digitaal Erfgoed wordt gestimuleerd om te werken met het **In
 
 :::::::::::::::::::::::::::::::::::::::: keypoints
 
-- Om afbeeldingen te publiceren moeten ze zijn voorzien van valide metadata.
-- De minimale metadata die nodig is om afbeeldingen van erfgoed objecten te kunnen publiceren is afhankelijk van het platform waarin deze worden gepubliceerd
-- Om de vindbaarheid van afbeeldingen te vergroten is het belangrijk om koppelvelden en liever zelfs UID's te gebruiken 
+- Om afbeeldingen te publiceren, moeten ze zijn voorzien van valide metadata.
+- De minimale metadata die nodig is om afbeeldingen van erfgoedobjecten te kunnen publiceren is afhankelijk van het platform waarop deze worden gepubliceerd.
+- Om de vindbaarheid van afbeeldingen te vergroten is het belangrijk om koppelvelden en liever zelfs UID's te gebruiken. 
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::

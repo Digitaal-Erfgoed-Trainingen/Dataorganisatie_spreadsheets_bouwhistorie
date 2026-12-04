@@ -14,7 +14,7 @@ exercises: 25
 ::::::::::::::::::::::::::::::::::::: objectives
 - Eenvoudige kwaliteitscontroles uitvoeren 
 - Een data dictionary gebruiken om de elementen van een dataset te definiëren en beschrijven
-- Data validatie gebruiken om datakwaliteit te waarborgen
+- Datavalidatie gebruiken om datakwaliteit te waarborgen
 - Een referentielijst of publieke thesaurus gebruiken om expliciet te maken wat er met een waarde wordt bedoeld
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -51,10 +51,10 @@ Zo zie je snel of er gekke waardes tussen zitten (denk aan glas met een dikte va
 :::
 
 ## Data dictionary
-Een data dictionary (ook wel data codebook) definieert en beschrijft de elementen van je dataset, 
-zodat de data door iedereen (inclusief jezelf over 6 maanden) juist wordt geïnterpreteerd.
+Een data dictionary (ook wel data codebook) definieert en beschrijft de elementen van je dataset. Dit zorgt dat iedereen (inclusief jezelf over 6 maanden) de data begrijpt.
 
 Een data dictionary bevat typisch de volgende onderdelen:
+
 - Naam van de kolom (bijv. kolomnaam zoals customer_id of leeftijd)
 - Gegevenstype (bijv. tekst/string, geheel getal/integer, datum)
 - Lengte en formaat (bijv. maximaal 50 tekens, JJJJ-MM-DD)
@@ -81,7 +81,7 @@ Bekijk het tabblad `data dictionary`.
 | Kleur | string | | Meerdere kleuren gescheiden door ; | Blank, zwart, lichtgeel, grijs, paars, mat | De kleur van het glas | |
 | Datering | string | | Vrije tekst | | Het geschatte jaar of periode waarin het glas is gemaakt | |
 
-Zoals besproken in [Hoofdstuk 3: veelvoorkomende fouten](03-veelvoorkomende-fouten.md) is een vrije tekst veld voor datering
+Zoals besproken in [Hoofdstuk 3: veelvoorkomende fouten](03-veelvoorkomende-fouten.md) is een vrije-tekst-veld voor datering
 misschien niet de meest handige manier.
 ::::
 :::
@@ -89,12 +89,12 @@ misschien niet de meest handige manier.
 ::: callout
 ## Constraints in een database
 In een database kun je het type data, toegestane lengte, formaat, toegestane waardes allemaal forceren. Dit noem je een `constraint`.
-Je krijgt dan een foutmelding als je probeert data die niet aan de voorwaarden voldoet toe te voegen, zoals een ander datatype of.
+Je krijgt dan een foutmelding als je probeert data toe te voegen die niet aan de voorwaarden voldoet, zoals tekst in plaats van een getal.
 :::
 
 
-## Data validatie
-Een foutje is snel gemaakt. Met data-validatie kun je dat voorkomen.
+## Datavalidatie
+Een foutje is snel gemaakt. Met datavalidatie kun je dat voorkomen.
 Laten we naar een voorbeeld kijken.
 
 ::: instructor
@@ -147,7 +147,7 @@ We kunnen wellicht in een andere kolom specificeren dat het hier om een tegel ga
 Concluderend, referentielijsten en publieke thesauri kunnen helpen bij het waarborgen van de datakwaliteit.
 Door expliciet te zijn over wat we bedoelen met een bepaalde waarde, voorkomen we verwarring.
 
-Publieke Thesauri zoals de RCE erfgoed thesaurus hebben bovendien nog een paar voordelen:
+Publieke thesauri zoals de Rijksdienst voor het Cultureel Erfgoed (RCE) thesaurus hebben bovendien nog een paar voordelen:
 
 - De URL die verwijst naar een bepaalde term blijft stabiel, ook al verandert de naam. 
 Voorbeeld: het gebruik van een term als `De gouden eeuw` is beladen en zou vervangen kunnen worden door een meer feitelijke term als de `17e eeuw`. Wanneer we besluiten dat collectief te doen voldoet een verandering in de thesaurus om alle gegevens up te daten. De URL's blijven onveranderd.
@@ -166,8 +166,8 @@ Voor `ijsglas`is dat [https://data.cultureelerfgoed.nl/term/id/cht/0caa0539-e7db
 
 
 ::::::::::::::::::::::::::::::::::::: keypoints 
-- Gebruik data validatie om datakwaliteit te waarborgen tijdens data verzameling.
-- Gebruik data filtering voor een snelle datacontrole.
-- Maak het zo expliciet mogelijk wat er met bepaalde waardes in een dataset wordt bedoeld.
+- Gebruik datavalidatie om datakwaliteit te waarborgen tijdens dataverzameling.
+- Gebruik datafiltering voor een snelle datacontrole.
+- Maak zo expliciet mogelijk wat er met bepaalde waardes in een dataset wordt bedoeld.
 Referentielijsten en publieke thesauri kunnen daarbij helpen en zorgen dat data beter doorzoekbaar worden.
 ::::::::::::::::::::::::::::::::::::::::::::::::

@@ -6,7 +6,7 @@ exercises: 0 # exercise time in minutes
 
 :::::::::::::::::::::::::::::::::::::: questions 
 
-- Welke fouten komen vaak voor in spreadsheet data?
+- Welke fouten komen vaak voor in spreadsheetdata?
 - Hoe kun je deze fouten voorkomen of herstellen?
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
@@ -74,10 +74,10 @@ In deze module gebruiken we bewust nog geen vaktermen als *normaalvorm* of *func
 ## Introductie
 
 Een spreadsheet is snel gemaakt, maar dat maakt het nog geen goede dataset.
-In dit hoofdstuk bespreken we fouten die vaak voorkomen in spreadsheet data.
+In dit hoofdstuk bespreken we fouten die vaak voorkomen in spreadsheetdata.
 De voorbeelden komen uit de dataset
 `historisch-glas-in-gebouwen_messy.xlsx`, met waarnemingen van historisch
-glas in monumenten. De data staat verdeeld over de tabbladen `voor 1900`,
+glas in gebouwen. De data staat verdeeld over de tabbladen `voor 1900`,
 `Na 1900` en `Datum onbekend`.
 
 We delen de fouten in twee groepen in:
@@ -88,7 +88,7 @@ We delen de fouten in twee groepen in:
    is die overal op dezelfde manier geschreven?
 
 Let op: het probleem zit soms in de cel, terwijl de oplossing in de opbouw
-ligt. Een eenheid haal je bijvoorbeeld uit de cel en zet je in de kolomnaam.
+ligt. Een eenheid (zoals millimeter) haal je bijvoorbeeld uit de cel en zet je in de kolomnaam.
 
 ::::::::::::::::::::::::::::::::::::: callout
 
@@ -121,7 +121,9 @@ naast elkaar, terwijl die niets met elkaar te maken hebben.
 - Of het glas blank of zwart is, staat alleen in de kop boven de tabel. Als je
   de tabellen onder elkaar plakt, ben je die informatie kwijt.
 
-**Wat kun je beter doen?** Kijk eerst of de tabellen over **hetzelfde soort
+**Wat kun je beter doen?** 
+
+Kijk eerst of de tabellen over **hetzelfde soort
 ding** gaan.
 
 - *Hetzelfde soort ding* (blank en zwart glas zijn allebei glaswaarnemingen):
@@ -138,7 +140,7 @@ dataset in losse stukken is geknipt.
 ### 2. Meerdere tabbladen voor dezelfde data
 
 **Voorbeeld.** De glaswaarnemingen staan verdeeld over drie tabbladen:
-`voor 1900`, `Na 1900` en `Datum onbekend`. De kolommen zijn niet overal
+`voor 1900`, `Na 1900` en `Datum onbekend`. De kolomnamen zijn niet overal
 gelijk: `Mon. nr.` heet op een ander tabblad `Monumentnr`, alleen tabblad `voor 1900`
 heeft een kolom `Dikte` en tabblad `Datum onbekend` heeft geen kolom `Datering`.
 
@@ -147,14 +149,18 @@ heeft een kolom `Dikte` en tabblad `Datum onbekend` heeft geen kolom `Datering`.
 - De naam van het tabblad bevat informatie (de periode) die niet in de tabel
   zelf staat. Bij opslaan als CSV ben je die kwijt.
 - Wie alles samen wil bekijken, moet de tabbladen eerst samenvoegen. Door de
-  verschillende kolommen gaat dat snel mis.
+  verschillende kolommnamen gaat dat snel mis.
 - Ook dekken de categorieën van de tabbladen niet alle mogelijke waarnemingen. Hoort een waarneming uit het jaar 1900 op het tabblad `voor 1900` of op `Na 1900`?
 
-**Wat kun je beter doen?** Zet alle waarnemingen in één tabel met dezelfde
-kolommen. De periode volgt dan vanzelf uit de kolommen met de datering. Gebruik tabbladen alleen voor echt verschillende dingen, zoals
+**Wat kun je beter doen?** 
+
+Zet alle waarnemingen in één tabel met dezelfde
+kolommen. De periode volgt dan vanzelf uit de kolommen met de datering. Gebruik tabbladen alleen voor verschillende dingen, zoals
 `waarnemingen` en `glassoorten`.
 
-**Wanneer is het geen probleem?** Tabbladen voor verschillende soorten data
+**Wanneer is het geen probleem?** 
+
+Tabbladen voor verschillende soorten data
 of voor uitleg zijn prima. Het probleem is één dataset die over meerdere
 tabbladen is verdeeld.
 
@@ -172,9 +178,11 @@ zien aan de gele achtergrondkleur.
 - Kleuren zijn niet voor iedereen goed te zien, bijvoorbeeld bij
   kleurenblindheid of een zwart-witprint.
 
-**Wat kun je beter doen?** Maak een extra kolom, zoals `zeker` met `ja` of
+**Wat kun je beter doen?** 
+
+Maak een extra kolom, zoals `zeker` met `ja` of
 `nee`. Wil je de twijfelgevallen toch zien? Gebruik dan voorwaardelijke
-opmaak die de kleur uit die kolom haalt.
+opmaak die bijvoorbeeld alle cellen met de waarde 'ja' oranje maakt.
 
 ### 4. Opmaak om de tabel mooi te maken
 
@@ -186,7 +194,7 @@ daardoor pas op rij 2.
 
 - Software verwacht de kolomnamen op de eerste rij. Een titel erboven
   verstoort het inlezen.
-- Samengevoegde cellen maken sorteren en filteren onmogelijk of onbetrouwbaar.
+- Samengevoegde cellen maken sorteren en filteren onbetrouwbaar of onmogelijk.
   Bij opslaan als CSV staat de waarde maar in één van de cellen.
 
 **Wat kun je beter doen?** Begin het werkblad met precies één rij
@@ -217,7 +225,7 @@ en maak die op.
   waarden. We gaan hiermee verder in [deze sectie in hoofdstuk 4](04-kwaliteitscontrole.md#data-dictionary).
 - Gebruik voor de betekenis van waarden een bestaande **referentielijst** of
   thesaurus (zie fout 12).
-- Voeg deze informatie desnoods toe als extra sheet in de spreadsheet, maar zorg er voor dat deze metadata niet staat in de sheet waar de data zich bevindt.
+- Voeg deze informatie desnoods toe als extra tabblad in de spreadsheet, maar zorg er voor dat deze metadata niet staat in de sheet waar de data zich bevindt.
 
 **Wanneer is het geen probleem?** Uitleg is waardevol. Het gaat alleen om de
 plek: buiten de data, op een eigen tabblad of in een eigen bestand.
@@ -237,17 +245,25 @@ monument kan meerdere ruiten (waarnemingen) hebben, en panden zonder nummer hete
 **Wat kun je beter doen?**
 
 - Geef elke rij een eigen code die **uniek** is, **nooit leeg** is en
-  **niet verandert**. Dat kan een simpel volgnummer zijn, bijvoorbeeld
-  `GLAS-0001`, `GLAS-0002`, …
+  **niet verandert**. Het makkelijkst is een volgnummer: `1`, `2`, `3`, …
+  Je mag er een vast voorvoegsel voor zetten, zoals `GLAS-0001`,
+  `GLAS-0002`. Dat voorvoegsel is voor elke rij hetzelfde en zegt niets
+  over die ene rij.
+- Geef de kolom een duidelijke naam, bijvoorbeeld `ruit_id`. Het hoeft
+  niet "UID" te heten.
+- Gebruik geen namen of omschrijvingen als UID, zoals "Grote Kerk" of
+  "raam links naast de deur". Die zijn vaak niet uniek, worden
+  verschillend geschreven en kunnen veranderen.
 - Zet het monumentnummer in een eigen kolom, altijd op dezelfde manier
   geschreven en alleen als getal. Het verwijst naar het monument.
-- Gebruik geen namen of omschrijvingen als UID.
 
 ## Waardes in de cel
 
 ### 7. Opmerkingen in een cel
 
-**Voorbeeld.** De cel wordt gebruikt als post-it: twijfel of een notitie
+**Voorbeeld.** 
+
+De cel wordt gebruikt als post-it: twijfel of een notitie
 staat in de waarde zelf, zoals `cilinderglas (?)` en
 `19e eeuw (niet 100% zeker)`.
 
@@ -257,11 +273,15 @@ staat in de waarde zelf, zoals `cilinderglas (?)` en
   is het een ander woord.
 - Je kunt niet filteren of tellen op "alle twijfelgevallen".
 
-**Wat kun je beter doen?** Leg twijfel vast in een eigen kolom, zoals `zeker`
-met `ja` of `nee`. Houd één kolom `opmerking` voor toelichting die je niet
-hoeft te tellen of te filteren.
+**Wat kun je beter doen?** 
 
-**Wanneer is het geen probleem?** Een opmerkingenkolom is juist handig. Het
+Leg twijfel vast in een eigen kolom, zoals `zeker`
+met `ja` of `nee`. Houd één kolom `opmerking` voor toelichting die je niet
+hoeft te tellen of te filteren. Wanneer je dit voor meer kolommen doet, zorg dat wel dat de kolomnaam duidelijk is, bijvoorbeeld `zeker_glas`.
+
+**Wanneer is het geen probleem?** 
+
+Een opmerkingenkolom is juist handig. Het
 wordt pas een probleem als belangrijke gegevens alleen in een opmerking staan.
 
 ### 8. Meer dan één gegeven in een cel
@@ -280,10 +300,10 @@ wordt pas een probleem als belangrijke gegevens alleen in een opmerking staan.
 
 - Zet alleen het getal in de cel en de eenheid in de kolomnaam, bijvoorbeeld
   `dikte_mm`. Reken alle waarden om naar die ene eenheid.
-- Verdeel een bereik over twee kolommen: `dikte_min_mm` = `6` en
+- Verdeel een bereik over meerdere kolommen: `dikte_min_mm` = `6` en
   `dikte_max_mm` = `8`.
 - Komen verschillende eenheden echt voor? Gebruik dan een kolom `waarde` met
-  alleen getallen en een kolom `eenheid` met een vaste keuzelijst.
+  alleen getallen en een kolom `eenheid` met een vaste lijst waaruit gekozen kan worden. In hoofdstuk 4 wordt dit verder uitgelegd.
 - Stel een controle in, zodat alleen getallen kunnen worden ingevoerd (zie [hoofdstuk 4: Kwaliteitscontrole, referentielijsten & publieke thesauri](04-kwaliteitscontrole.md)).
 
 **Wanneer is het geen probleem?** Als je de waarde alleen wilt laten zien en
@@ -372,7 +392,7 @@ verschillende soorten informatie in aparte kolommen. Meer hierover staat in
 
 - Zet één dataset in één doorlopende tabel; gebruik aparte tabellen alleen voor verschillende soorten dingen.
 - Leg informatie vast in kolommen, niet in kleur of opmaak.
-- Zet uitleg en metadata buiten de data, in een README of data dictionary.
+- Zet uitleg en metadata buiten de data, in een README-bestand of data dictionary.
 - Geef elke rij een Unieke Identificatiecode die nooit leeg is en niet verandert.
 - Zet één gegeven per cel: getallen zonder eenheid, lijstjes op aparte rijen en datums als `jjjj-mm-dd`.
 - Kies één manier voor ontbrekende waarden.
