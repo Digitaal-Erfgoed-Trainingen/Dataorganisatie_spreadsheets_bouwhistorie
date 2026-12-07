@@ -84,7 +84,7 @@ Na deze oefening bespreken we gezamenlijk wat er mis was met de data en hoe je d
 ## Oplossing
 
 * Neem ongeveer 10 minuten de tijd voor deze oefening.
-* Alle fouten die worden beschreven in hoofdstuk [Meestvoorkomende fouten](03-meestvoorkomende-fouten.md) komen voor in de rommelige dataset, behalve 'Niet invullen van nullen'. 
+* Alle fouten die worden beschreven in hoofdstuk [Meestvoorkomende fouten](03-veelvoorkomende-fouten.md) komen voor in de rommelige dataset, behalve 'Niet invullen van nullen'. 
 
 :::::::::::::::::::::::::
 
