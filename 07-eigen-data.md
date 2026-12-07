@@ -39,7 +39,7 @@ Scroll nog eens door de [veelvoorkomende fouten](03-veelvoorkomende-fouten.md) o
 Schrijf ook dingen op die al goed zijn!
 2. Kun je met behulp van datavalidatie de toekomstige dataverzameling verbeteren? Zie [hoofdstuk 4: Kwaliteitscontrole, referentielijsten & publieke thesauri](04-kwaliteitscontrole.md)
 3. Kun je met het gebruik van een data dictionary, referentielijsten of thesauri je dataset minder foutgevoelig maken en bruikbaarder maken voor anderen? Zie [hoofdstuk 4: Kwaliteitscontrole, referentielijsten & publieke thesauri](04-kwaliteitscontrole.md)
-4. Exporteer de data naar een tekstbestand, zoals CSV (*comma-separated values*). Zie [hoofdstuk 5: Data exporteren](05-export.md).
+4. Exporteer de data naar een tekstbestand, zoals CSV (*comma-separated values*). Zie [hoofdstuk 5: Data exporteren](06-export.md).
 5. (Bonus) Laad het tekstbestand (zoals CSV) in je favoriete database-software, programmeertaal of analyse-omgeving.
 
 :::: solution
