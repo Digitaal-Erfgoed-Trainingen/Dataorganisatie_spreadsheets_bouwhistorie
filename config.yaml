@@ -85,5 +85,5 @@ profiles:
 # This space below is where custom yaml items (e.g. pinning
 # sandpaper and varnish versions) should live
 
-sandpaper: sandpaper: carpentries/sandpaper@e2a963e82
+sandpaper: 'carpentries/sandpaper@e2a963e82'
 
